@@ -7,6 +7,10 @@
 ## Description
 Outils de suivi informatif des crypto-actifs et ETF.
 
+## Guide disponible
+
+[Comprendre et vérifier](docs/COMPRENDRE-ET-VERIFIER.md) : repères pédagogiques, risques et liens vers l'AMF. Aucun conseil financier ni ordre d'achat.
+
 ## Domaines / Métiers / Consoles concernés
 - Cours
 - portefeuilles et ETF
@@ -21,7 +25,7 @@ Outils de suivi informatif des crypto-actifs et ETF.
 - `assets/` : emplacement de ressources (Autre)
 
 ## Statut
-🚧 Squelette prévu — fonctionnalités non implémentées. Synchronisé avec GITHUB_PROJECTS_SYNC.md.
+Guide pédagogique disponible; les outils de suivi restent prévus.
 
 ## Classement et suivi
 
@@ -43,5 +47,5 @@ Outils de suivi informatif des crypto-actifs et ETF.
 
 ## Statut
 
-Squelette de démarrage uniquement; les fonctionnalités listées sont prévues et ne sont pas déclarées comme implémentées.
+Le guide ci-dessus est disponible; les outils listés restent prévus.
 Suivi central : https://github.com/secouworld/github-sync/blob/main/GITHUB_PROJECTS_SYNC.md
